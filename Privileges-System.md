@@ -98,7 +98,7 @@ Example: "/privilege privilege --remove -group vipGroup -privilege core:exposePl
 
 **Player Promotion**
 
-"/privilege promote <param>"
+"/privilege promote <param<"
 
 Set player group:
 
