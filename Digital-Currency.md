@@ -16,8 +16,8 @@ Balance Check
 
 Add to Balance
 
-"/oxygens currency --add -player <username> -amount <value>
+"/oxygens currency --add -player <username> -amount <value>"
 
 Remove from Balance
 
-"/oxygens currency --remove -player <username> -amount <value>
+"/oxygens currency --remove -player <username> -amount <value>"
