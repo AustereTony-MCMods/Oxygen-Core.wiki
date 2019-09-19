@@ -28,19 +28,19 @@ Example: "/privilege info --groups-list"
 
 Group information: 
 
-"/privilege info --group-info -group <name>"
+"/privilege info --group-info -group <name<"
 
 Example: "/privilege info --group-info -group operatorsGroup"
 
 Group privileges list:
 
-"/privilege info --group-privileges -group <name>" 
+"/privilege info --group-privileges -group <name<" 
 
 Example: "/privilege info --group-privileges -group operatorsGroup"
 
 Check player group:
 
-"/privilege info --player-group -player <username>" 
+"/privilege info --player-group -player <username<" 
 
 Example: "/privilege info --player-group -player AustereTony"
 
@@ -52,7 +52,7 @@ Create group:
 
 - Basic version:
 
-"/privilege group --create -group <name>"
+"/privilege group --create -group <name<"
 
 Example: "/privilege group --create -group vipGroup"
 
@@ -70,7 +70,7 @@ WIP.
 
 Remove group:
 
-"/privilege group --remove -group <name>"
+"/privilege group --remove -group <name<"
 
 Example: "/privilege group --remove -group vipGroup"
 
