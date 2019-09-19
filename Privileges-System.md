@@ -58,7 +58,7 @@ Example: "/privilege group --create -group vipGroup"
 
 - Full version:
 
-"/privilege group --create -group <name> -prefix <prefix> -suffix <suffix> -username-color <color> -prefix-color <color> -suffix-color <color> -chat-color <color>"
+"/privilege group --create -group <name< -prefix <prefix< -suffix <suffix< -username-color <color< -prefix-color <color< -suffix-color <color< -chat-color <color<"
 
 You can use only the necessary parameters.
 
@@ -82,7 +82,7 @@ To avoid frequent saving of data to disk when working with privileges, the indic
 
 Add privilege to the group:
 
-"/privilege privilege --add -group <name> -privilege <name> -value <value> (--save)" 
+"/privilege privilege --add -group <name< -privilege <name< -value <value< (--save)" 
 
 The "value" parameter defines the value of the privilege. The format of the value may differ depending on the type of privilege. 
 
@@ -92,7 +92,7 @@ Example: "/privilege privilege --add -group vipGroup -privilege core:exposePlaye
 
 Remove privilege from group:
 
-"/privilege privilege --remove -group <name> -privilege <name> (--save)" 
+"/privilege privilege --remove -group <name< -privilege <name< (--save)" 
 
 Example: "/privilege privilege --remove -group vipGroup -privilege core:exposePlayersOffline"
 
@@ -102,7 +102,7 @@ Example: "/privilege privilege --remove -group vipGroup -privilege core:exposePl
 
 Set player group:
 
-"/privilege promote -group <name> -player <username>"
+"/privilege promote -group <name< -player <username<"
 
 Example: "/privilege promote -group vipGroup -player AustereTony"
 
