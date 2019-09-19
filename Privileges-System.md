@@ -14,7 +14,9 @@ Setting up groups and access rights is done through a game chat or server consol
 
 Command syntax: "/'command' 'argument' 'parameters...'". There may be several parameters, their order is not important. A parameter is preceded by a hyphen ("-") if a value is specified after it. A parameter without values ​​has a double hyphen ("-").
 
-### Information
+### Chat Commands
+
+**Information**
 
 "/privilege info <params...>"
 
@@ -42,7 +44,7 @@ Check player group:
 
 Example: "/privilege info --player-group -player AustereTony"
 
-### Work with Groups
+**Work with Groups**
 
 "/privilege group <params...>"
 
@@ -72,7 +74,7 @@ Remove group:
 
 Example: "/privilege group --remove -group vipGroup"
 
-### Work with Privileges
+**Work with Privileges**
 
 "/privilege privilege <params...>"
 
@@ -94,7 +96,7 @@ Remove privilege from group:
 
 Example: "/privilege privilege --remove -group vipGroup -privilege core:exposePlayersOffline"
 
-### Player Promotion
+**Player Promotion**
 
 "/privilege promote <param>"
 
