@@ -12,7 +12,7 @@ Privilege system data is stored in two json files along the path ".minecraft\oxy
 
 Setting up groups and access rights is done through a game chat or server console. To synchronize changes with the client, the player needs to reconnect to the server.
 
-Command syntax: "/'command' 'argument' 'parameters...'". There may be several parameters, their order is not important. A parameter is preceded by a hyphen ("-") if a value is specified after it. A parameter without values ​​has a double hyphen ("-").
+Command syntax: "/<command< <argument< <parameters...<". There may be several parameters, their order is not important. A parameter is preceded by a hyphen ("-") if a value is specified after it. A parameter without values ​​has a double hyphen ("-").
 
 ### Chat Commands
 
