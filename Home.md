@@ -8,7 +8,7 @@ Oxygen data is separated from the rest of the game and world data and stored in 
 
 ### Navigation
 
-Configuration
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
 
 Privileges
 
