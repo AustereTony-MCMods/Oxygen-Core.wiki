@@ -11,6 +11,7 @@ Oxygen data is separated from the rest of the game and world data and stored in 
 [Configuration](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
 
 [Privileges System](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privileges-System)
+
 Digital Currency
 
 Interface Settings
