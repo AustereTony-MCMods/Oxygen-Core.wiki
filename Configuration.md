@@ -1,87 +1,79 @@
-To configure the basic parameters of Oxygen Core, several configuration files are used. All files located in the ".minecraft/config/oxygen/" folder. They will be created after the first launch of the game.
+# Configuration
 
-### Client Config
+Oxygen uses its own configuration system based on json files. Configuration files by default created in the "./minecraft/config/oxygen" folder when the game is launched for the first time. In addition to the configuration files, this folder also stores additional project data (privilege system data, presets, client settings, etc.), therefore it is not recommended to delete the entire oxygen folder - to reset the configuration, delete only
+configuration files.
 
-The "oxygen_client.json" file contains the client settings. The parameters of this config are not synchronized with the client when connected to the server.
+The parameters in the configuration files are in two sections: "client" and "server". Options in the section
+"client" applies only to the client. The options in the server section apply to both the client and the server.
+Also, some parameters from this section are synchronized with the client (when connected to the server) for the correct operation of graphical interfaces, etc.
 
-_The type of value specified in brackets_
+## Core
 
-**Parameters**
+Core has two configuration files: "oxygen.json" and "privileges.json". The basic Oxygen settings and Core options 
+are contained in the file "oxygen.json", the file "privileges.json" contains the privilege system settings.
 
-"io_threads_amount" (int) -
+**Oxygen Configuration**
 
-The number of threads processing disk operations (reading and writing files).
-
-"network_threads_amount" (int) -
-
-The number of threads processing network operations (sending and reading packets).
-
-"routine_threads_amount" (int) -
-
-The number of threads processing the remaining operations.
-
-"scheduler_threads_amount" (int) -
-
-The number of threads processing the operation scheduler.
-
-"interact_with_rmb" (boolean) -
-
-Defines how to interact with entities and objects. When set to "true", the right mouse button will be used for interaction (instead of creating an key binding).
-
-### Server Config
-
-The file "oxygen_server.json" contains the server settings. The parameters of this config are not synchronized with the client when connected to the server.
-
-_The type of value specified in brackets_
-
-**Parameters**
-
-"io_threads_amount" (int) -
-
-The number of threads processing disk operations (reading and writing files).
-
-"network_threads_amount" (int) -
-
-The number of threads processing network operations (sending and reading packets).
-
-"routine_threads_amount" (int) -
-
-The number of threads processing the remaining operations.
-
-"scheduler_threads_amount" (int) -
-
-The number of threads processing the operation scheduler.
-
-"shared_data_save_delay_minutes" (int) -
-
-Data recording interval (total player data) in minutes. Data is recorded only when there is a change.
-
-"players_data_save_delay_minutes" (int) -
-
-Interval of data recording (personal data of players) in minutes. Data is recorded only when there is a change.
-
-"sync_configs" (boolean) -
-
-Determines whether some configs will be synchronized with the client when the player connects to the server.
-
-"enable_privileges" (boolean) -
-
-Determines if the privilege system is active.
-
-"sync_privileges" (boolean) -
-
-Determines whether the player’s privileges will be synchronized with the client when the player connects to the server.
-
-### Privileges Config
-
-The file "privileges_server.json" located in the subfolder "privilege/" contains the server settings of the privilege system. The parameters of this config are not synchronized with the client when connected to the server.
-
-_The type of value specified in brackets_
+File structure:
+![](https://github.com/AustereTony-MCMods/Oxygen-Core/blob/info/wiki/images/oxygen_config.png)
 
 Parameters:
-"enable_formatted_chat" (boolean) -
 
-Determines if chat formatting is active. The privilege system, in addition to setting rights, adds the setting of prefixes, suffixes and their colors in the chat.
+ Client
+ - "data_save_peroid_seconds" [int] - data save period in seconds
+   The data of all modules is saved only if there are changes, the period of checking for changes and saving set by this value (client data).
+ - "enable_notifications_key" [boolean] - enable the "open notification menu" key
+   If "true", then the key binding "open notification menu" will be created and added to the control settings menu.
+ - "enable_accept_key" [boolean] - enable the "accept request" key
+ - "enable_reject_key" [boolean] - enable the "reject request" key
+ - "enable_interaction_key" [boolean] - enable the "interaction" key
+ - "date_format_pattern" [string] - date display format pattern (for menus)
+   Scheme for displaying the date in some menus specified by a string for the java SimpleDateFormat object.
+ 
+ Server
+ - "io_threads_amount" [int] - the number of threads for processing I/O operations
+   Oxygen input and output operations are asynchronous, this parameter is responsible for the number of threads for processing these operations.
+ - "routine_threads_amount" [int] - the number of threads for processing routine operations
+   Most of the routine operations in Oxygen are asynchronous, this parameter is responsible for the number of threads to process these operations.
+ - "scheduler_threads_amount" [int] - the number of threads for processing pending tasks
+   Oxygen scheduled tasks are asynchronous, this parameter is responsible for the number of threads for processing these operations.
+ - "data_save_period_seconds" [int] - data save period in seconds
+   The data of all modules is saved only if there are changes, the period of checking for changes and saving
+   set by this value (server data).
+ - "sync_configs" [boolean] - allow synchronization of marked config options with clients
+   Some configuration options of the "server" section are marked for synchronization with the client, this is necessary for the correct operation of graphic
+   interfaces. If "true", then the configuration will be synchronized with the client when connecting to the server.
+ - "enable_privileges" [boolean] (synchronized) - allow the use of the privilege system
+   If true, then the built-in permission system will be used.
+ - "sync_entities_health" [boolean] - enable synchronization of health of tracked entities
+   Oxygen contains its own parameter tracker for tracked entities. If true, the health metrics of the monitored entities
+   will be synchronized with the client.
+ - "sync_entities_absorption_value" [boolean] - allow synchronization of the absorption value of tracked entities
+ - "sync_entities_armor_value" [boolean] - enable synchronization of armor of tracked entities
+ - "sync_entities_active_effects" [boolean] - allow synchronization of active effects of tracked entities
+ 
+**Privilege Configuration**
 
-The functions of the remaining parameters of this config should be obvious.
+File structure:
+![](https://github.com/AustereTony-MCMods/Oxygen-Core/blob/info/wiki/images/privileges_config.png)
 
+Parameters:
+
+ Server
+ - "enable_formatted_chat" [boolean] (synchronized) - enable chat formatting (roles)
+   If true, messages will be formatted according to the formatting set for the player role.
+ - "enable_chat_formatting_role_management" [boolean] (synchronized) - allow changing the active chat formatting mode for the player
+   If "true", then the player, if there are several roles, can switch the chat formatting from the list of available roles or disable it altogether.
+ - "enable_custom_formatted_chat" [boolean] - enable the use of a custom pattern to format chat
+   If true, then the formatting scheme represented by the "custom_formatted_chat_pattern" and "custom_formatted_chat_prefix_pattern" parameters will be used.
+   The color of messages of players without roles (without formatting) and the color of additional characters in the formatting scheme is determined by the parameter ""custom_formatted_default_chat_color".
+ - "custom_formatted_chat_pattern" [string] - pattern for formatting the chat (if the player does not have a prefix)
+   The formatting scheme of a player’s message in the absence of a prefix. The @username element is replaced with the username when sending the message.
+ - "custom_formatted_chat_prefix_pattern" [string] - a pattern for formatting the chat (if the player has a prefix)
+   The formatting scheme for a player’s message if there is a prefix The elements "@prefix" and "@username" are replaced with the prefix and username, respectively, when sending a message.
+ - "custom_formatted_default_chat_color" [int] - default chat color index (index of TextFormatting element)
+   The index of the TextFormatting enumeration element that defines the color of the chat and additional characters in the chat formatting schemes.
+ - "show_prefix" [boolean] - show the prefix specified by the role
+ - "enable_nickname_color" [boolean] - use the nickname color specified by the role
+ - "enable_prefix_color" [boolean] - use the prefix color specified by the role
+ - "enable_chat_color" [boolean] - use the message color specified by the role
