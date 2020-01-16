@@ -68,3 +68,8 @@ Oxygen Core содержит API проекта и требуется для в�
 Просмотр информации по своим привилегиям и управление ими (для операторов) доступно через специальное меню.
 
 Информация: [Ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System-RU)
+
+
+## Навигация
+
+### [Чёрные Списки Предметов](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists-RU)
