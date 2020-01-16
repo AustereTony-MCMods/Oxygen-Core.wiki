@@ -41,3 +41,10 @@ When creating a role, you must specify:
    The color of the chat message.
    
 When adding a role privilege, you must enter the privilege value in accordance with the specified value type (boolean, int).
+
+## Core
+
+Privileges added by Core:
+
+  - "core:exposeOfflinePlayers" [id - 10, type - BOOLEAN] - the ability to see players online with "offline" activity status and interact with them (in the menu).
+  
