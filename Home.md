@@ -1,6 +1,6 @@
 # Oxygen
 
-_RU version:_ [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Home-RU)
+### _RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Home-RU)_
 
 Oxygen is a set of modifications for the client and server that adds many extensions to the multiplayer game, as well as tools for creating an economy and various activities, inspired by the functionality of MMORPG games. A key feature is the use of graphical interfaces for all functions. The project contains an embedded system privileges for setting permissions for players.
 
