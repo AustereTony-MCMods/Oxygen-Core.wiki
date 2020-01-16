@@ -1,17 +1,70 @@
-This modification is an API for mods of the Oxygen series. These mods are aimed at expanding the economy and creating a system of social interaction of players in a multiplayer game.
+# Oxygen
 
-**Supported MC versions: 1.12.2**
+Oxygen is a set of modifications for the client and server that adds many extensions to the multiplayer game, as well as tools for creating an economy and various activities, inspired by the functionality of MMORPG games. A key feature is the use of graphical interfaces for all functions. The project contains an embedded system privileges for setting permissions for players.
 
-_This is for both server and client_
+The project consists of separate modifications (modules) using a common API. 
 
-Oxygen data is separated from the rest of the game and world data and stored in the ".minecraft/oxygen" folder. The data of each world and player is stored in different folders (both for the server and for the client). World save and data are connected by a unique identifier, which is generated in the save folder in the file "worldid.txt" in the subfolder "oxygen/" the first time the world is loaded.
+Currently available modules:
 
-### Navigation
+- Exchange
 
-[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
+- Friends List
 
-[Privileges System](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privileges-System)
+- Groups
 
-[Digital Currency](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Digital-Currency)
+- Interaction (WIP)
 
-[Interface Customization](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Interface-Customization)
+- Mail
+
+- Menu
+
+- Merchants
+
+- Player Interaction
+
+- Players List
+
+- Teleportation
+
+- Trade
+
+**Addons**
+
+- Currency Providers
+
+Oxygen Core contains the project API and is required for all modules.
+
+All Oxygen data is stored in a separate directory and cannot damage the data of players or the server.
+
+### Configuration
+
+**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
+
+### Economy
+
+To implement the economy, the project contains its own virtual currency system, which allows using several virtual currencies at the same time. By default, Oxygen adds three virtual currencies: coins [index 0], shards [1] and vouchers [2]. The currency coins is the base currency and is used in all modules. Additional currency may be used only in special modules.
+
+It is possible to connect a new currency or replace an existing one from other modification with Currency Provider. 
+
+Currently available currency support:
+
+- Grand Econony (EnderPay, Forge Essentials, Sponge, Vault)
+
+- FSMM
+
+- Legend of Zelda Mod
+
+Graphical interfaces contain widgets for currencies: an icon, a tooltip with a name. These properties can be changed through configuration files.
+
+**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Economy)
+
+### Privileges
+
+The privilege system allows players to assign roles with a specific set of privileges and chat formatting. Roles have
+the priority that is used to resolve privilege conflicts as well as chat formatting. Every player can have up to 5 roles. Roles are displayed when you hover over the player’s nickname in any menu.
+
+The function of switching the active chat formatting is available if the player has several roles. It can be activated in configs.
+
+Viewing information on your privileges and managing them (for operators) is available through a special menu.
+
+**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
