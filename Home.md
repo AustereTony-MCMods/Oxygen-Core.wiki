@@ -71,6 +71,14 @@ Viewing information on your privileges and managing them (for operators) is avai
 
 **Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
+### Presets
+
+Presets are a system of additional settings with automatic synchronization when a client connects.
+
+Existing Presets:
+
+- [Item Categories](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Categories)
+
 ## Navigation
 
 **[Item Balcklists](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)**
