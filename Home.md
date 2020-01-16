@@ -70,3 +70,7 @@ The function of switching the active chat formatting is available if the player 
 Viewing information on your privileges and managing them (for operators) is available through a special menu.
 
 **Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
+
+## Navigation
+
+### [Item Balcklists](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)
