@@ -15,6 +15,7 @@ are contained in the file "oxygen.json", the file "privileges.json" contains the
 **Oxygen Configuration**
 
 File structure:
+
 ![](https://github.com/AustereTony-MCMods/Oxygen-Core/blob/info/wiki/images/oxygen_config.png)
 
 Parameters:
@@ -55,6 +56,7 @@ Parameters:
 **Privilege Configuration**
 
 File structure:
+
 ![](https://github.com/AustereTony-MCMods/Oxygen-Core/blob/info/wiki/images/privileges_config.png)
 
 Parameters:
