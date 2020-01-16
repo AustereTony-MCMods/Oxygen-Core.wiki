@@ -72,4 +72,4 @@ Oxygen Core содержит API проекта и требуется для в�
 
 ## Навигация
 
-### [Чёрные Списки Предметов](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists-RU)
+**[Чёрные Списки Предметов](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists-RU)**
