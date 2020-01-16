@@ -73,4 +73,4 @@ Viewing information on your privileges and managing them (for operators) is avai
 
 ## Navigation
 
-### [Item Balcklists](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)
+**[Item Balcklists](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Blacklists)**
