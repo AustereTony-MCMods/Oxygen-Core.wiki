@@ -69,6 +69,13 @@ Oxygen Core содержит API проекта и требуется для в�
 
 Информация: [Ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System-RU)
 
+### Пресеты
+
+Пресеты это система дополнительных настроек с автоматической синхронизацией при подключении клиента.
+
+Существующие пресеты:
+
+- [Категории Предметов](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Item-Categories-RU)
 
 ## Навигация
 
