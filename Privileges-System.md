@@ -1,109 +1,43 @@
-The privileges system allows you to configure some parameters for individual groups of players. The group has a name and a set of privileges with the given parameters. The privilege system can be disabled through the configuration file "oxygen_server.json" by setting the flag "enable_privileges" to "false".
+# Privilege System
 
-For a group, you can configure the chat display options: prefix, postfix, prefix color, postfix color, nickname and chat color. To access these settings, you need to enable chat formatting in the "pivileges_server.json" file by setting the "enable_formatted_chat" flag to "true", you can also disable unnecessary options there.
+The privilege system allows players to assign roles with a specific set of privileges and chat formatting. Roles have priority, which is used to resolve privilege conflicts, as well as chat formatting. Each player can have up to 5 roles. Roles displayed on hover the cursor on the player’s nickname in any menu. The maximum number of roles for a server is 127 (0.10).
 
-Initially, there are two groups: "defaultGroup" and "operatorsGroup". All players use the defaultGroup rights by default. The "operatorsGroup" group contains a full set of privileges with the most convenient parameters and is intended for debugging and use by server operators. Removing these groups is prohibited.
+Oxygen adds the role "Operator" [id/priority 100], which contains a set of privileges with recommended values ​​for the operator. This role cannot be deleted or edited.
 
-Privileges duplicate configuration. For almost all settings in the configuration files there is a corresponding privilege. If you need to specify the value of a privilege, you must use the same value as in the config (seconds, minutes, etc.), as well as the same type of value.
+Roles can have privileges, which are identified values ​​of a certain type. Values privileges can override configuration settings or add additional permissions to players. By default, players do not have roles, and operators have full access to privilege settings.
 
-When player connected to a server, all the settings of player group are synchronized with the client for the full functioning of the interfaces. You can disable synchronization by setting the "sync_privileges" flag to "false" in the "oxygen_server.json" file (not recommended).
+Any player can view a list of their roles, the current formatting of the chat (and change it) and a list of privileges for each role in the privilege menu. The privilege menu can be opened with the command "/oxygenc core -privileges". Privileges System management are made through the menu in the "Roles" sections (creating, editing roles and managing the list of privileges) and "Players" (adding and removing roles to players). The "Roles" and "Players" sections are available only to operators.
 
-Privilege system data is stored in two json files along the path ".minecraft\oxygen\worlds\<world-id>\server\privilege\". The file "groups.json" contains the settings of the groups, and "players.json" is a list of players indicating the group.
+_Note: Changes in the "Players" section are not automatically synchronized with client in version 0.10. To see the changes, you need to re-open the menu._
 
-Setting up groups and access rights is done through a game chat or server console. To synchronize changes with the client, the player needs to reconnect to the server.
+### Creating Roles
 
-Command syntax: "/<command< <argument< <parameters...<". There may be several parameters, their order is not important. A parameter is preceded by a hyphen ("-") if a value is specified after it. A parameter without values ​​has a double hyphen ("-").
+Creating a role is done through the privileges menu in the "Roles" section (for operators only).
 
-### Chat Commands
+When creating a role, you must specify:
+ - Name
 
-**Information**
+   The role name will be displayed in the privilege menu and when you hover over the player’s nickname in any menu.
+   May contain spaces, length must not exceed 24 characters.
+ - Identifier/Priority
 
-"/privilege info <params...>"
+   The identifier must be a number from 0 to 127 and must bu unique. The identifier is also
+   role priority. The higher the priority (the greater the number), the higher the importance of the role. If a player has roles with the same privileges,
+   the privilege value from a higher priority role will be used (same to chat formatting).
+ - Prefix (Optional)
 
-Group list:
+   The prefix will be shown in the chat when sending a message. May contain spaces, length must not exceed 16 characters.
+ - Role Name Color
 
-"/privilege info --groups-list"
+   It will be used in the privilege menu and when you hover on the player’s nickname in any menu.
+ - Prefix color
 
-Example: "/privilege info --groups-list"
+   Will be used when sending a chat message.
+ - Nick's color
 
-Group information: 
+   Will be used when sending a chat message.
+ - Chat Color
 
-"/privilege info --group-info -group <name<"
-
-Example: "/privilege info --group-info -group operatorsGroup"
-
-Group privileges list:
-
-"/privilege info --group-privileges -group <name<" 
-
-Example: "/privilege info --group-privileges -group operatorsGroup"
-
-Check player group:
-
-"/privilege info --player-group -player <username<" 
-
-Example: "/privilege info --player-group -player AustereTony"
-
-**Work with Groups**
-
-"/privilege group <params...>"
-
-Create group:
-
-- Basic version:
-
-"/privilege group --create -group <name<"
-
-Example: "/privilege group --create -group vipGroup"
-
-- Full version:
-
-"/privilege group --create -group <name< -prefix <prefix< -suffix <suffix< -username-color <color< -prefix-color <color< -suffix-color <color< -chat-color <color<"
-
-You can use only the necessary parameters.
-
-Example: "/privilege group --create -group vipGroup -prefix VIP -prefix-color aqua"
-
-Edit group:
-
-WIP.
-
-Remove group:
-
-"/privilege group --remove -group <name<"
-
-Example: "/privilege group --remove -group vipGroup"
-
-**Work with Privileges**
-
-"/privilege privilege <params...>"
-
-To avoid frequent saving of data to disk when working with privileges, the indication to save data must be set manually. To do this, add the "--save" parameter when entering the command. If you do not save the changes, they will be reset after the restart. Only relevant for this command.
-
-Add privilege to the group:
-
-"/privilege privilege --add -group <name< -privilege <name< -value <value< (--save)" 
-
-The "value" parameter defines the value of the privilege. The format of the value may differ depending on the type of privilege. 
-
-To change value just add privilege with new value.
-
-Example: "/privilege privilege --add -group vipGroup -privilege core:exposePlayersOffline -value true"
-
-Remove privilege from group:
-
-"/privilege privilege --remove -group <name< -privilege <name< (--save)" 
-
-Example: "/privilege privilege --remove -group vipGroup -privilege core:exposePlayersOffline"
-
-**Player Promotion**
-
-"/privilege promote <param<"
-
-Set player group:
-
-"/privilege promote -group <name< -player <username<"
-
-Example: "/privilege promote -group vipGroup -player AustereTony"
-
-To reset a group, you need to add the player to the default group "defaultGroup".
+   The color of the chat message.
+   
+When adding a role privilege, you must enter the privilege value in accordance with the specified value type (boolean, int).
