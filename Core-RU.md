@@ -13,7 +13,7 @@
 
 ### Система Привилегий
 
-Информация: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Provilege-System-RU)
+Информация: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System-RU)
 
 ### Статус Активности
 
