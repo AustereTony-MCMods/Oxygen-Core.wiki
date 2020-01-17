@@ -28,7 +28,7 @@ Currently available modules:
 
 - Players List
 
-- Teleportation
+- [Teleportation](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Home)
 
 - [Trade](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Home)
 
