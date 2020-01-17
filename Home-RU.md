@@ -17,7 +17,7 @@ Oxygen это набор модификаций для клиента и сер�
 
 - Menu
 
-- Merchants
+- [Merchants](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Home-RU)
 
 - Player Interaction
 
