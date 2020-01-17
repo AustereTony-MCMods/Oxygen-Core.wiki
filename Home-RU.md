@@ -31,7 +31,7 @@ Oxygen это набор модификаций для клиента и сер�
 
 - Currency Providers
 
-Oxygen Core содержит API проекта и требуется для всех модулей.
+[Oxygen Core](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Core-RU) содержит API проекта и требуется для всех модулей.
 
 Все данные Oxygen хранятся в отдельной директории и не могут повредить данные игроков или сервера.
 
