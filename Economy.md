@@ -11,19 +11,19 @@ Graphical interfaces contain widgets for currencies: an icon, a tooltip with a n
 
 To work with the players currency balance, there are commands available to operators and console. The target player must be online.
 
-**Balance check:** "/oxygenop core -currency -balance <target> <currency index>"
+**Balance check:** "/oxygenop core -currency -balance {target} {currency index}"
 
 Usage example: "/oxygenop core -currency -balance @s 0"
 
-**Setting balance:** "/oxygenop core -currency -set <target> <currency index> <value>"
+**Setting balance:** "/oxygenop core -currency -set {target} {currency index} {value}"
 
 Usage example: "/oxygenop core -currency -set AustereTony 2 1000"
 
-**Replenish balance:** "/oxygenop core -currency -add <target> <currency index> <value>"
+**Replenish balance:** "/oxygenop core -currency -add {target} {currency index} {value}"
 
 Usage example: "/oxygenop core -currency -add AustereTony 1 100"
 
-**Balance reduction:** "/oxygenop core -currency -remove <target> <currency index> <value>"
+**Balance reduction:** "/oxygenop core -currency -remove {target} {currency index} {value}"
 
 Usage example: "/oxygenop core -currency -remove @s 0 1000"
 
