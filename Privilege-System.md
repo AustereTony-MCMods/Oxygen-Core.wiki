@@ -42,6 +42,22 @@ When creating a role, you must specify:
    
 When adding a role privilege, you must enter the privilege value in accordance with the specified value type (boolean, int).
 
+### Player Roles Management
+
+You can add a role to a player or remove it in the privileges menu in the "Players" section. To do this, use the appropriate contextual options for the player (the context menu is called by clicking RMB on the player’s nickname). This section displays online players and players who already have roles. Changes in this section are synchronized only when the menu is reopened.
+
+In addition, adding and removing roles is also available using commands. Commands are available to operators (permission level 2) and the console.
+
+The user name or selector can be used as the target (only players, except @a).
+
+**Adding a role to a player:** "/oxygenop core -privileges -add-role {target} {role id}"
+
+Example: "/oxygenop core -privileges -add-role @s 100"
+
+**Removing a player role:** "/oxygenop core -privileges -remove-role {target} {role id}"
+
+Example: "/oxygenop core -privileges -remove-role AustereTony 100"
+
 ## Core
 
 Privileges added by Core:
