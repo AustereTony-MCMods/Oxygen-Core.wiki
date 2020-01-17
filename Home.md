@@ -20,7 +20,7 @@ Currently available modules:
 
 - Menu
 
-- Merchants
+- [Merchants](https://github.com/AustereTony-MCMods/Oxygen-Merchants/wiki/Home)
 
 - Player Interaction
 
