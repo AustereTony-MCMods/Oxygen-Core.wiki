@@ -34,7 +34,7 @@ Currently available modules:
 
 - Currency Providers
 
-Oxygen Core contains the project API and is required for all modules.
+[Oxygen Core](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Core) contains the project API and is required for all modules.
 
 All Oxygen data is stored in a separate directory and cannot damage the data of players or the server.
 
