@@ -40,7 +40,7 @@ All Oxygen data is stored in a separate directory and cannot damage the data of 
 
 ### Configuration
 
-**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
+**Information:** [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Configuration)
 
 ### Economy
 
@@ -58,7 +58,7 @@ Currently available currency support:
 
 Graphical interfaces contain widgets for currencies: an icon, a tooltip with a name. These properties can be changed through configuration files.
 
-**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Economy)
+**Information:** [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Economy)
 
 ### Privileges
 
@@ -69,7 +69,7 @@ The function of switching the active chat formatting is available if the player 
 
 Viewing information on your privileges and managing them (for operators) is available through a special menu.
 
-**Information:** [Link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
+**Information:** [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
 ### Presets
 
