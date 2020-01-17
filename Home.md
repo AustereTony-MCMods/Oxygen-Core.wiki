@@ -30,7 +30,7 @@ Currently available modules:
 
 - Teleportation
 
-- Trade
+- [Trade](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Home)
 
 **Addons**
 
