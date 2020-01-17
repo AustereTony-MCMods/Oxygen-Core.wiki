@@ -11,20 +11,20 @@
 Для работы с балансом валют существуют команды, доступные операторам и консоли. Игрок, для которого выполняются
 эти команды должен быть онлайн.
 
-**Проверка баланса:** "/oxygenop core -currency -balance <target> <currency index>"
+**Проверка баланса:** "/oxygenop core -currency -balance {target} {currency index}"
 
 Пример использования: "/oxygenop core -currency -balance @s 0"
 
 
-**Установка баланса:** "/oxygenop core -currency -set <target> <currency index> <value>"
+**Установка баланса:** "/oxygenop core -currency -set {target} {currency index} {value}"
 
 Пример использования: "/oxygenop core -currency -set AustereTony 2 1000"
 
-**Пополнение баланса:** "/oxygenop core -currency -add <target> <currency index> <value>"
+**Пополнение баланса:** "/oxygenop core -currency -add {target} {currency index} {value}"
 
 Пример использования: "/oxygenop core -currency -add AustereTony 1 100"
 
-**Уменьшение баланса:** "/oxygenop core -currency -remove <target> <currency index> <value>"
+**Уменьшение баланса:** "/oxygenop core -currency -remove {target} {currency index} {value}"
 
 Пример использования: "/oxygenop core -currency -remove @s 0 1000"
 
