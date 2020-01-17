@@ -13,7 +13,7 @@ Oxygen это набор модификаций для клиента и сер�
 
 - Interaction
 
-- Mail
+- [Mail](https://github.com/AustereTony-MCMods/Oxygen-Mail/wiki/Home-RU)
 
 - Menu
 
