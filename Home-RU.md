@@ -27,7 +27,7 @@ Oxygen это набор модификаций для клиента и сер�
 
 - Teleportation
 
-- Trade
+- [Trade](https://github.com/AustereTony-MCMods/Oxygen-Trade/wiki/Home-RU)
 
 **Аддоны:**
 
