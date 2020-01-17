@@ -16,7 +16,7 @@ Currently available modules:
 
 - Interaction (WIP)
 
-- Mail
+- [Mail](https://github.com/AustereTony-MCMods/Oxygen-Mail/wiki/Home)
 
 - Menu
 
