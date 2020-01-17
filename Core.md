@@ -22,10 +22,12 @@ Activity statuses (online, away, not disturb, offline) are created for the conve
 
 The notification menu is designed to store incoming requests and important messages. By default, opens by pressing the "N" key (the key can be disabled through the config) or with the command "/oxygenc core -notifications". All notifications are reset when you exit the game.
 
-It is possible to send a system notification using a chat command available to operators and the console "/oxygenop core -notification {target} {message}"
+It is possible to send a system notification using a chat command available to operators and the console: "/oxygenop core -notification {target} {message}".
+
+The target can be a player’s nickname or selector (only players, excluding @a) or pointer "-all" (send to all player online).
 
 Usage example:
-"/oxygenop core -notification @a The server will be restarted within 10 minutes."
+"/oxygenop core -notification -all The server will be restarted within 10 minutes."
 
 **Requests**
 
@@ -34,4 +36,4 @@ be displayed in the overlay (can be disabled through the settings menu), all the
 
 ### Client Settings
 
-The settings menu is used to configure the client and graphical interfaces. You can open the menu with the command "/oxygenc core -settings" or through the general menu (Oxygen Menu). Settings are stored in the "settings.json" files in the ".minecraft/config/oxygen/data/client/settings/" folder. In the case of manual editing, the settings can be reloaded with the command "/oxygenc core -settings -reload-settings".
+The settings menu is used to configure the client and graphical interfaces. You can open the menu with the command "/oxygenc core -settings" or through the general menu (Oxygen Menu). Settings are stored in the "settings.json" file in the ".minecraft/config/oxygen/data/client/settings/" folder. In the case of manual editing, the settings can be reloaded with the command "/oxygenc core -settings -reload-settings".
