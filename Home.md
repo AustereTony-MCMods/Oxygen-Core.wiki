@@ -10,6 +10,8 @@ The project consists of separate modifications (modules) using a common API.
 
 Currently available modules:
 
+- [Daily Rewards](https://github.com/AustereTony-MCMods/Oxygen-Daily-Rewards/wiki)
+
 - Exchange
 
 - Friends List
