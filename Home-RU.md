@@ -7,6 +7,8 @@ Oxygen это набор модификаций для клиента и сер�
 
 Проект состоит из отдельных модификаций (модулей), использующих общее API. На данный момент доступны модули:
 
+- [Daily Rewards](https://github.com/AustereTony-MCMods/Oxygen-Daily-Rewards-RU/wiki)
+
 - Exchange
 
 - Friends List
