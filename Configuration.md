@@ -21,6 +21,7 @@ File structure:
 Parameters:
 
  Client
+ - "region_id" - [string] - identifier of the time zone in which the client is located (eg: "Europe/Moscow" or "UTC+3")
  - "data_save_peroid_seconds" [int] - data save period in seconds
 
    The data of all modules is saved only if there are changes, the period of checking for changes and saving set by this value (client data).
@@ -32,11 +33,15 @@ Parameters:
  - "enable_reject_key" [boolean] - enable the "reject request" key
 
  - "enable_interaction_key" [boolean] - enable the "interaction" key
- - "date_format_pattern" [string] - date display format pattern (for menus)
+ - "date_time_formatter_pattern" [string] - date display format pattern (for menus)
 
-   Scheme for displaying the date in some menus specified by a string for the java SimpleDateFormat object.
+   Scheme for displaying the date in some menus specified by a string for the java DateTimeFormatter object.
  
  Server
+ - "region_id" - [string] - identifier of the time zone in which the server is located (eg: "Europe/Moscow" or "UTC+3") 
+
+The time zone identifier is used to correctly determine the time zone in which the server is located and further work with time stamps. If you want the server to use a specific time zone, then you must specify it (https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). If you do not specify a time zone, then the default time zone defined by the system will be used.
+
  - "io_threads_amount" [int] - the number of threads for processing I/O operations
 
    Oxygen input and output operations are asynchronous, this parameter is responsible for the number of threads for processing these operations.
