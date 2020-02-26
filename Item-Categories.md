@@ -4,7 +4,7 @@ Item categories are used to sort and list items in menus. Categories based on
 tabs of creative inventory of the vanilla game and do not change dynamically.
 
 Currently used:
-
+- Shop
 - Trade
 
 Item categories are used as a filter for items in the trade menu and the sales history menu.
@@ -12,7 +12,7 @@ Item categories are used as a filter for items in the trade menu and the sales h
 ### Customization
 
 Categories and subcategories are configured through the file "item_categories.json" located along the path 
-".minecraft/config/oxygen/data/server/trade/presets". For each category, a name and a set of 
+".minecraft/config/oxygen/data/server/presets/core/item categories". For each category, a name and a set of 
 subcategories are defined. For each subcategory, a name and a set of items are determined that will 
 be displayed in it. To determine an item, its registration name is used, all other properties 
 are ignored. As the name of categories/subcategories, you can use the final name (e.g. "Items"), 
