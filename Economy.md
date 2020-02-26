@@ -29,4 +29,4 @@ Usage example: "/oxygenop core -currency -remove @s 0 1000"
 
 ## Currency Providers
 
-There is the possibility of connecting a new currency or replacing an existing one from other modifications using Currency Providers. By default, any provider will replace the "coins" [index 0]. In order to change this or add a new currency is required change the currency index in the provider’s config, the range of available indixes is from 0 to 127. To avoid conflicts with the new Oxygen currency, which will be added later it is recommended to specify an index greater than 10.
+There is the possibility of connecting a new currency or replacing an existing one from other modifications using Currency Providers. By default, any provider will replace the "coins" [index 0]. In order to change this or add a new currency is required change the currency index in the provider’s config, the range of available indices is from 0 to 127. To avoid conflicts with the new Oxygen currency, which will be added later it is recommended to specify an index greater than 10.
