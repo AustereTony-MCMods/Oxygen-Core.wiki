@@ -6,9 +6,8 @@ Oxygen adds the role "Operator" [id/priority 100], which contains a set of privi
 
 Roles can have privileges, which are identified values ​​of a certain type. Values privileges can override configuration settings or add additional permissions to players. By default, players do not have roles, and operators have full access to privilege settings.
 
-Any player can view a list of their roles, the current formatting of the chat (and change it) and a list of privileges for each role in the privilege menu. The privilege menu can be opened with the command "/oxygenc core -privileges". Privileges System management are made through the menu in the "Roles" sections (creating, editing roles and managing the list of privileges) and "Players" (adding and removing roles to players). The "Roles" and "Players" sections are available only to operators.
-
-_Note: Changes in the "Players" section are not automatically synchronized with client in version 0.10. To see the changes, you need to re-open the menu._
+Any player can view a list of their roles, the current formatting of the chat (and change it) and a list of privileges for each role in the privilege menu. The privilege menu can be opened with the command "/oxygenc core -privileges".
+The management menu can be opened with command "/oxygenc core -privileges -management". Privileges System management are made through the menu in the "Roles" sections (creating, editing roles and managing the list of privileges) and "Players" (adding and removing roles to players). The "Roles" and "Players" sections are available only to operators.
 
 ### Creating Roles
 
