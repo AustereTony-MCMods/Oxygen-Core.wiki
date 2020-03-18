@@ -14,6 +14,10 @@ Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Econo
 
 Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
+### Commands
+
+Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Commands)
+
 ### Activity Statuses
 
 Activity statuses (online, away, not disturb, offline) are created for the convenience of interaction between players. Players offline but being on the server does not appear in the lists and will not receive requests. For offline players on hover the status icon displays the time of the last activity (for players in the list of friends, group members, etc.).
