@@ -1,6 +1,6 @@
 # Oxygen
 
-_Actual for Oxygen 0.10_
+_Actual for Oxygen 0.11_
 
 ***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Home-RU)***
 
@@ -60,6 +60,8 @@ Currently available currency support:
 
 - FSMM
 
+- FTB Money
+
 - Legend of Zelda Mod
 
 Graphical interfaces contain widgets for currencies: an icon, a tooltip with a name. These properties can be changed through configuration files.
@@ -74,6 +76,8 @@ the priority that is used to resolve privilege conflicts as well as chat formatt
 The function of switching the active chat formatting is available if the player has several roles. It can be activated in configs.
 
 Viewing information on your privileges and managing them (for operators) is available through a special menu.
+
+Parameters can also be configured globally via configuration files or default privileges.
 
 **Information:** [link](https://github.com/AustereTony-MCMods/Oxygen-Core/wiki/Privilege-System)
 
