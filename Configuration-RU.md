@@ -6,7 +6,7 @@ Oxygen использует собственную систему конфигу
 
 ## Core
 
-Core имеет два файла конфигурации: "oxygen.json" и "privileges.json". Основные настройки Oxygen и опции Core содержатся в файле "oxygen.json", файл "privileges.json" содержит настройки системы привилегий.
+Core имеет два файла конфигурации: "core.json" и "core-privileges.json". Основные настройки Oxygen и опции Core содержатся в файле "core.json", файл "core-privileges.json" содержит настройки системы привилегий.
 
 **Конфигурация Oxygen**
 
