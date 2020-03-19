@@ -9,8 +9,8 @@ Also, some parameters from this section are synchronized with the client (when c
 
 ## Core
 
-Core has two configuration files: "oxygen.json" and "privileges.json". The basic Oxygen settings and Core options 
-are contained in the file "oxygen.json", the file "privileges.json" contains the privilege system settings.
+Core has two configuration files: "core.json" and "core-privileges.json". The basic Oxygen settings and Core options 
+are contained in the file "core.json", the file "core-privileges.json" contains the privilege system settings.
 
 **Oxygen Configuration**
 
