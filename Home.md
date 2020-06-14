@@ -32,7 +32,7 @@ Currently available modules:
 
 - [Shop](https://github.com/AustereTony-MCMods/Oxygen-Shop/wiki/Home)
 
-- [Shop](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Home)
+- [Store](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Home)
 
 - [Teleportation](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Home)
 
